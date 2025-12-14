@@ -1,0 +1,146 @@
+/* Basic Reset and Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9; /* Light gray background */
+    color: #333;
+}
+
+/* --- Layout Container --- */
+.container {
+    width: 90%;
+    max-width: 900px; /* Max width for a readable resume/bio */
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+    background-color: #007bff; /* Blue header */
+    padding: 15px 0;
+    text-align: center;
+}
+
+.nav-item {
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.nav-item:hover {
+    background-color: #0056b3;
+}
+
+.nav-item.active {
+    background-color: #0056b3;
+    border-bottom: 3px solid #ffc107; /* Yellow highlight for active page */
+}
+
+/* --- Headings --- */
+h1 {
+    color: #007bff;
+    text-align: center;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #333;
+    margin-top: 25px;
+    border-left: 5px solid #007bff;
+    padding-left: 10px;
+}
+
+/* --- Bio-data Specific Styles (Table) --- */
+
+/* Updated container style since there is no photo alignment */
+.bio-container-no-photo {
+    margin-bottom: 20px;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.data-table th, .data-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.data-table th {
+    background-color: #f9f9f9;
+    width: 35%; 
+    font-weight: bold;
+    color: #007bff;
+}
+
+/* --- Resume Specific Styles --- */
+.section-block {
+    margin-bottom: 20px;
+    padding-left: 5px;
+}
+
+.skills-list {
+    list-style: none;
+    padding: 0;
+    display: flex; 
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills-list li {
+    background-color: #e9ecef;
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-size: 0.95em;
+}
+
+/* --- JavaScript Elements Styling --- */
+.js-button {
+    background-color: #28a745; /* Green button */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    transition: background-color 0.3s;
+}
+
+.js-button:hover {
+    background-color: #1e7e34;
+}
+
+.hidden-content {
+    display: none; /* Class used by JS to hide content initially */
+    padding: 15px;
+    border: 1px dashed #28a745;
+    background-color: #e2f4e5;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.hidden-content ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background-color: #333;
+    color: white;
+    font-size: 0.8em;
+    margin-top: 20px;
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Your Name</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="nav-item">🏠 Bio-data</a>
+            <a href="resume.html" class="nav-item active">📜 Resume</a>
+        </nav>
+    </header>
+
+    <main class="container resume-page">
+        <header class="resume-header">
+            <h1>Manya</h1>
+            <p class="contact-info">Email: manya.23cs069@sode-edu.in | Phone: 7019047677 </p>
+        </header>
+        
+        <section class="section-block">
+            <h2>Summary</h2>
+            <p>A motivated and results-oriented seeking to leverage strong academic background and technical skills in a challenging role. Proficient in [Key Programming Language] and web development fundamentals.</p>
+        </section>
+
+        <section class="section-block">
+            <h2>Technical Skills (JS Interactive)</h2>
+            <button id="showProficiency" class="js-button">Show Skill Proficiency Levels</button>
+            <div id="proficiency-details" class="hidden-content">
+                </div>
+            <ul class="skills-list">
+                <li data-skill="HTML5">HTML5</li>
+                <li data-skill="CSS3">CSS3</li>
+                <li data-skill="JavaScript">JavaScript</li>
+                <li data-skill="Python">Python</li>
+            </ul>
+        </section>
+        <section class="section-block">
+            <h2>Education</h2>
+            <div class="entry">
+                <h3>B.E in CSE- SMVITM</h3>
+                <p class="date">2023 – 2027 | Bantakal</p>
+               
+            </div>
+        </section>
+
+        <section class="section-block">
+            <h2>Projects / Experience</h2>
+            <div class="entry">
+                
+                <ul>
+                    <li>Developed the front-end using HTML and CSS for a responsive user interface.</li>
+                    <li>Implemented interactive features using *JavaScript* for client-side validation.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // 1. Define the skill data
+        const skillsData = {
+            "HTML5": "Expert (5+ projects)",
+            "CSS3": "Advanced (Used Flexbox & Grid)",
+            "JavaScript": "Intermediate (Understands DOM manipulation)",
+            "Python": "Beginner (Basic scripting)"
+        };
+
+        const detailsDiv = document.getElementById('proficiency-details');
+        const showButton = document.getElementById('showProficiency');
+        
+        // 2. Function to generate and display the proficiency list
+        function displayProficiencies() {
+            let htmlContent = '<ul>';
+            for (const skill in skillsData) {
+                htmlContent += <li><strong>${skill}:</strong> ${skillsData[skill]}</li>;
+            }
+            htmlContent += '</ul>';
+            
+            detailsDiv.innerHTML = htmlContent;
+            detailsDiv.classList.remove('hidden-content'); // Show the content
+            showButton.style.display = 'none'; // Hide the button after click
+        }
+
+        // 3. Attach the function to the button click event
+        showButton.addEventListener('click', displayProficiencies);
+    </script>
+</body>
+</html>
